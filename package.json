@@ -22,7 +22,7 @@
     "@mui/material": "7.3.8",
     "@mui/x-date-pickers": "8.27.2",
     "dayjs": "1.11.23",
-    "dexie": "4.3.0",
+    "dexie": "4.4.7",
     "dexie-react-hooks": "4.2.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
