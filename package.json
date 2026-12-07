@@ -48,7 +48,7 @@
     "@vitest/coverage-v8": "4.1.12",
     "@vitest/eslint-plugin": "1.6.28",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
     "fake-indexeddb": "6.2.8",
