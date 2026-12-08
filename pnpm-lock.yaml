@@ -30,11 +30,11 @@ importers:
         specifier: 1.11.23
         version: 1.11.23
       dexie:
-        specifier: 4.3.0
-        version: 4.3.0
+        specifier: 4.4.7
+        version: 4.4.7
       dexie-react-hooks:
         specifier: 4.2.0
-        version: 4.2.0(@types/react@19.2.18)(dexie@4.3.0)(react@19.2.8)
+        version: 4.2.0(@types/react@19.2.18)(dexie@4.4.7)(react@19.2.8)
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -2045,8 +2045,8 @@ packages:
       dexie: '>=4.2.0-alpha.1 <5.0.0'
       react: '>=16'
 
-  dexie@4.3.0:
-    resolution: {integrity: sha512-5EeoQpJvMKHe6zWt/FSIIuRa3CWlZeIl6zKXt+Lz7BU6RoRRLgX9dZEynRfXrkLcldKYCBiz7xekTEylnie1Ug==}
+  dexie@4.4.7:
+    resolution: {integrity: sha512-wemFiCl3DTCnfzyqepUTX1ugbYbkTrw3aEZOG7YjAOUoEQB5g5PrEywPzk5JpbX/SxqQ9IvjUpxCDIEjoOWEfA==}
 
   dezalgo@1.0.4:
     resolution: {integrity: sha512-rXSP0bf+5n0Qonsb+SVVfNfIsimO4HEtmnIpPHY8Q1UCzKlQrDMfdobr8nJOOsRgWCyMRqeSBQzmWUMq7zvVig==}
@@ -5865,13 +5865,13 @@ snapshots:
 
   dequal@2.0.3: {}
 
-  dexie-react-hooks@4.2.0(@types/react@19.2.18)(dexie@4.3.0)(react@19.2.8):
+  dexie-react-hooks@4.2.0(@types/react@19.2.18)(dexie@4.4.7)(react@19.2.8):
     dependencies:
       '@types/react': 19.2.18
-      dexie: 4.3.0
+      dexie: 4.4.7
       react: 19.2.8
 
-  dexie@4.3.0: {}
+  dexie@4.4.7: {}
 
   dezalgo@1.0.4:
     dependencies:
