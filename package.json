@@ -51,7 +51,7 @@
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
-    "fake-indexeddb": "6.2.8",
+    "fake-indexeddb": "6.2.9",
     "jsdom": "28.1.0",
     "license-checker": "25.0.1",
     "msw": "2.15.0",
